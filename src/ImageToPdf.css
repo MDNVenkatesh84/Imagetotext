@@ -1,0 +1,60 @@
+.container {
+  
+    width: auto;
+    margin: 30PX;
+    padding: 40px;
+    text-align: center;
+    background: white;
+    border: 2px dashed black;
+    border-radius: 70px;
+  }
+  
+  .title {
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  .description {
+    color: gray;
+    margin-bottom: 15px;
+  }
+  
+  .upload-box {
+    border: 2px dashed black;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 80%;
+    background: #f8f8f8;
+  }
+  
+  .image-icon {
+    width: 50px;
+    display: block;
+    margin: auto;
+  }
+  
+  .upload-text {
+    color: gray;
+    font-size: 14px;
+  }
+  
+  .formats {
+    color: gray;
+    font-size: 12px;
+  }
+  
+  .browse-button {
+    background: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .browse-button:hover {
+    background: #45a049;
+  }
+  

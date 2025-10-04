@@ -1,0 +1,45 @@
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 30px;
+  }
+  
+  .grid-button {
+    width: px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid #181717;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 6px rgba(77, 16, 190, 0.1);
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .grid-button:hover {
+    box-shadow: 0 6px 10px rgb(81, 81, 81);
+  }
+  
+  .button-icon {
+    color: #906cff;
+    width: 70px;
+    height: 30px;
+  }
+  
+  .button-text {
+    margin-top: 8px;
+    font-size: 18px;
+    color: black;
+    font-weight: 500;
+  }
+  
+  @media (max-width: 768px) {
+    .button-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  

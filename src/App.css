@@ -1,0 +1,90 @@
+/* Full page styling */
+body {
+  background-color: #efeaf5 !important; /* Ensure consistent background */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin-top: 40px;
+  background-color: white;
+  border: 2px dashed black;
+  padding: 30px;
+  border-radius: 10px;
+  margin: auto;
+  width: 50%;
+}
+
+/* Ensure no unwanted background color */
+.parent-container {
+  background-color: #efeaf5 !important;
+  padding: 20px 0;
+}
+
+/* Navigation Buttons */
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+}
+
+.nav-buttons button {
+  background-color: #3b4db9;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.nav-buttons button:hover {
+  background-color: #2a3c8d;
+}
+
+/* Upload Box */
+.upload-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 40%;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Drop Area */
+.drop-area {
+  border: 2px dashed #000;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.drop-area img {
+  width: 50px;
+}
+
+.formats {
+  color: gray;
+  font-size: 12px;
+}
+
+/* Browse Button */
+.browse-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.browse-btn:hover {
+  background-color: #1e7e34;
+}

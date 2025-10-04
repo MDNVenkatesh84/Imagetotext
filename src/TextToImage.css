@@ -1,0 +1,13 @@
+.text-container {
+  opacity: 0;
+  position: fixed; /* Move it out of normal layout */
+  left: -9999px; /* Place it outside the viewport */
+  white-space: pre-wrap; /* Preserve text formatting */
+  font-family: monospace;
+  font-size: 16px;
+  width: 1000px;
+  text-align: left;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+}
